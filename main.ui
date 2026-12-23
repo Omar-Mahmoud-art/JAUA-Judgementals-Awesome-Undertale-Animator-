@@ -67,7 +67,7 @@
     </property>
     <layout class="QVBoxLayout" name="verticalLayout">
      <item>
-      <widget class="QListView" name="OBJECTS">
+      <widget class="QTreeView" name="OBJECTS">
        <property name="maximumSize">
         <size>
          <width>16777215</width>
@@ -79,7 +79,7 @@
      <item>
       <widget class="QTabWidget" name="tabWidget">
        <property name="currentIndex">
-        <number>0</number>
+        <number>1</number>
        </property>
        <widget class="QWidget" name="tab">
         <attribute name="title">
