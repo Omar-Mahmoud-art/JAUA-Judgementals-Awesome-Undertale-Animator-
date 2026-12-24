@@ -11,6 +11,9 @@ It is slightly too over ambitious for someone who is still learning PyQT6 BUT HE
 1. adding sprites
 2. Keyframes (and curves)
 3. A timeline (kinda)
+4. Camera
+5. Layers
+6. the ability to crop images
 ## What needs to be added
 1. actual animation capabilities (there is code for it but I still haven't really connected it to anything)
 2. adding audio and sfx
@@ -22,3 +25,6 @@ It is slightly too over ambitious for someone who is still learning PyQT6 BUT HE
 8. some sort of animator for like battle sprite animations n sh
 9. auto looping for certain animations
 10. Make it under 1 gig
+11. save and load scenes
+12. merge scenes
+13. text capability
